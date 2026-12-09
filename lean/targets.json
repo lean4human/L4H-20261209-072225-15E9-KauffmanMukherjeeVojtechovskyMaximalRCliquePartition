@@ -9,5 +9,35 @@
   "harness_revision": "3c7feca4c5b3db77c2eb837228d8c3240ce17095",
   "repository": "lean4human/L4H-20261209-072225-15E9-KauffmanMukherjeeVojtechovskyMaximalRCliquePartition",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "In every finite connected rack $(Q,*)$, do the inclusion-maximal $R$-cliques form a partition of $Q$? Equivalently, does each $x\\in Q$ belong to exactly one inclusion-maximal $R$-clique?",
+          "title": "Kauffman–Mukherjee–Vojtěchovský Problem 5.23 on partitioning finite connected racks by maximal R-cliques",
+          "value": "The question asks whether transitivity of the right multiplication group forces commuting right translations to define a partition into maximal cliques."
+        },
+        "zh": {
+          "statement": "在任意有限连通 rack $(Q,*)$ 中，按包含关系极大的 $R$-团是否构成 $Q$ 的一个划分？等价地，每个 $x\\in Q$ 是否恰好属于一个按包含关系极大的 $R$-团？",
+          "title": "Kauffman–Mukherjee–Vojtěchovský 问题 5.23：极大 R-团是否划分有限连通 rack",
+          "value": "该问题考察右乘群在底集上的传递性是否会迫使由右平移交换关系确定的极大团构成一个划分。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Louis H. Kauffman",
+          "Sujoy Mukherjee",
+          "Petr Vojtěchovský"
+        ],
+        "locator": "arXiv:2504.09368v1, §5.5, printed p. 21, Problem 5.23. Right racks are defined on p. 13, connectedness on p. 17, and R-cliques and inclusion maximality on pp. 17–19.",
+        "path": "README.md",
+        "prior_credit": "Kauffman, Mukherjee and Vojtěchovský supply the counterexample in Example 5.11. In their connected quandle ConnectedQuandle(10,1), the right translation of 1 commutes with those of 0 and 3, while the right translations of 0 and 3 do not commute. Maximal extensions of the two cliques {0,1} and {1,3} are therefore distinct and contain 1. The multiplication table in the example gives those two pairs as maximal cliques already.",
+        "revision": "de74a8ae1c66603147d42f4a6c430e48759c3b4b",
+        "sha256": "efd49084249ec4c8703ef505a7fa51c56ccb807cc9ac94365246ece089b7cbe7"
+      },
+      "state": "preparing",
+      "target_digest": "38eb45c806b6cb02041b215c7d26a945f1f2ee5ead0a5ac26e984198f376190e"
+    }
+  }
 }
