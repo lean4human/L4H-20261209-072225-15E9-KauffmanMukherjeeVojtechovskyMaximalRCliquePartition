@@ -24,6 +24,30 @@
           "value": "该问题考察右乘群在底集上的传递性是否会迫使由右平移交换关系确定的极大团构成一个划分。"
         }
       },
+      "review": {
+        "boundary_cases": "A singleton is admitted and has exactly one maximal clique. Every singleton subset of a nonempty rack is a clique, and the empty subset cannot be maximal.",
+        "correspondence": {
+          "conclusion": "For each element there must be exactly one inclusion-maximal R-clique containing it, giving precisely the required partition.",
+          "correspondence": "The paper defines racks on p. 13, connectedness on p. 17 and R-cliques on pp. 17–18. Proposition 5.15 on p. 19 uses inclusion maximality. Example 5.11 supplies the overlapping cliques that settle Problem 5.23.",
+          "definitions": "Right permutations with right self-distributivity encode racks. A clique is a subset with commuting right translations and maximality is with respect to inclusion.",
+          "hypotheses": "The frozen statement requires a finite nonempty carrier, bijective right translations, right self-distributivity and transitivity of the group they generate.",
+          "reviewer": "site-review-B_S1lQSLwnxZWRQjsmMRK7mUKNUcKaJ_QifSgCct5UQ",
+          "scope": "This covers Problem 5.23 for arbitrary finite connected racks. The cardinality and divisibility questions 5.22 and 5.24 and the two size thresholds of 5.25 have their own conclusions.",
+          "source_statement": "Problem 5.23 in arXiv:2504.09368v1, Section 5.5, printed page 21, asks whether maximal R-cliques in a finite connected rack Q partition Q."
+        },
+        "dependencies": "The frozen target uses Mathlib subgroup closure, finite vector notation and permutations. It elaborates under Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679.",
+        "domains": "Q is a finite nonempty carrier. Permutations act on Q, and Finset Q represents every subset of Q. Relabeling along Q ≃ Fin n preserves the rack, action and clique predicates.",
+        "evidence": {
+          "audit_sha256": "97f0b00db631115e51e7331e060990ff2a3e5412d88db31759ec3c315a9d5fa7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a36a71a4b613ac6afae14a37a4057f91e6eae5225bb12c4d1aa294c55dc34850"
+        },
+        "nonvacuity": "The ten-element quandle of Example 5.11 meets both rack hypotheses and admits two intersecting maximal cliques, so the occurrence of uniqueness is mathematically substantive.",
+        "preparer": "site-publication-de74a8ae1c66603147d42f4a6c430e48759c3b4b",
+        "reviewer": "site-review-B_S1lQSLwnxZWRQjsmMRK7mUKNUcKaJ_QifSgCct5UQ",
+        "source_sha256": "efd49084249ec4c8703ef505a7fa51c56ccb807cc9ac94365246ece089b7cbe7",
+        "target_digest": "38eb45c806b6cb02041b215c7d26a945f1f2ee5ead0a5ac26e984198f376190e"
+      },
       "source": {
         "authors": [
           "Louis H. Kauffman",
@@ -36,7 +60,7 @@
         "revision": "de74a8ae1c66603147d42f4a6c430e48759c3b4b",
         "sha256": "efd49084249ec4c8703ef505a7fa51c56ccb807cc9ac94365246ece089b7cbe7"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "38eb45c806b6cb02041b215c7d26a945f1f2ee5ead0a5ac26e984198f376190e"
     }
   }
